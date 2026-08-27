@@ -1,0 +1,20 @@
+{
+  "name": "telepresence-robot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telepresence robot — React dashboard + Socket.IO",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "prestart": "npm run build",
+    "start": "SERVE_STATIC=true npm start --prefix backend",
+    "certs": "bash scripts/generate-certs.sh",
+    "start:https": "npm run build && USE_HTTPS=true SERVE_STATIC=true npm start --prefix backend",
+    "dev:signaling": "npm run dev --prefix backend",
+    "dev:ui": "npm run dev --prefix frontend",
+    "dev:vision": "python3 vision/server.py",
+    "slam:demo": "python3 scripts/slam_demo.py",
+    "dev": "echo \"Run in 3 terminals: npm run dev:signaling, npm run dev:ui, npm run dev:vision\"",
+    "start:signaling-only": "npm start --prefix backend"
+  }
+}

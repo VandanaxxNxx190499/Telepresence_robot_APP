@@ -1,0 +1,7 @@
+node_modules/
+backend/certs/*.pem
+dist/
+.env
+.env.local
+*.log
+.DS_Store
